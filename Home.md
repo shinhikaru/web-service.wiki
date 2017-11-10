@@ -1,1 +1,11 @@
-Welcome to the web-service wiki!
+アジャイル開発
+
+・進捗管理ツール　
+    JIRA
+・開発環境
+　　SpringBoot
+    Gradle
+・変更が多い
+
+・二週間単位でリリース
+　できる範囲の課題をやる。
